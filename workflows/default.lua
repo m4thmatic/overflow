@@ -80,15 +80,14 @@
 
 return T{
     name = 'default',
-    navmesh = 'Purgonorgo.nav',
+    navmesh = '',
 
     steps = T{
-        { type = 'move_to', x = -288, y = -503, tolerance = 0.3 },
-        --{ type = 'move_to', x = 0, y = 0, tolerance = 0.3 },
-        --{ type = 'wait', duration = 1.0 },
-        --{ type = 'target', name = 'Moogle' },
-        --{ type = 'interact' },
-        --{ type = 'wait', duration = 0.5 },
-        --{ type = 'menu', actions = T{ 'down', 'enter', 'enter' }, delay = 0.5 },
+        { type = 'move_to', x = 0, y = 0, tolerance = 0.3 },
+        { type = 'wait', duration = 1.0 },
+        { type = 'target', name = 'Moogle' },
+        { type = 'interact' },
+        { type = 'wait', duration = 0.5 },
+        { type = 'menu', actions = T{ 'down', 'enter', 'enter' }, delay = 0.5 },
     },
 };
